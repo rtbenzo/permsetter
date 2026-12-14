@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PermSetter support</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="../">PermSetter</a>
+    <nav>
+      <a href="./">Support</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../copyright/">Copyright</a>
+      <a href="../terms/">Terms</a>
+      <a href="../appstore/">App Store</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Support</h1>
+    <p class="lede">Write to NetCore LLC and a person reads it.</p>
+    <div class="card">
+      <p><strong>Email</strong><br><a href="mailto:richbenson2@icloud.com">richbenson2@icloud.com</a></p>
+      <p>Include the macOS version, the app you picked, the permission you picked, and the text PermSetter showed.</p>
+    </div>
+    <h2>Reset one app</h2>
+    <p>Select the app in the list, or choose Choose Another App and pick an application anywhere on the Mac. Choose a permission, or All. Click Reset to default and confirm. macOS forgets the saved decision for your user. The app asks again the next time it needs that access.</p>
+    <h2>All applications</h2>
+    <p>Check All applications to reset every app PermSetter found in Applications and in your home Applications folder. A filter does not leave apps out. Confirm the count in the dialog before the reset runs.</p>
+    <h2>What a reset does not do</h2>
+    <p>PermSetter does not grant access. It does not change Location Services. Location Services is in System Settings. A reset does not delete the app.</p>
+    <h2>If the reset says it is not permitted</h2>
+    <p>PermSetter calls <code>/usr/bin/tccutil</code>. A sandboxed copy of the app cannot do that. Run the copy built without the App Sandbox. The same command in Terminal is <code>tccutil reset Camera com.example.app</code>, with the permission and the bundle identifier you want.</p>
+    <h2>The App Store</h2>
+    <p>If PermSetter was bought on the App Store, Apple handles the charge and the refund. NetCore LLC does not see the card number.</p>
+  </main>
+  <footer>© 2026 NetCore LLC · <a href="../privacy/">Privacy</a> · <a href="../copyright/">Copyright</a> · <a href="../terms/">Terms</a></footer>
+</body>
+</html>
